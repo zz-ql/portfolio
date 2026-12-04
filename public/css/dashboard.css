@@ -1,0 +1,407 @@
+
+
+html, body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 100%;
+    scroll-behavior: smooth;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+#topbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+    color: white;
+    background-color: rgb(74, 185, 233);
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    z-index: 1000;
+}
+
+#program {
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+#topbar a {
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+    padding: 10px 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background-color: rgba(255, 252, 252, 0.337);
+    border-radius: 20px;
+    
+    
+}
+#buttons {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-right: 20px;
+}
+
+hr {
+    width: 99%;
+    background-color: white;
+    height: 1px;
+}
+
+#container1 {
+
+    background-image: url('../img/background/thumb-1920-1400111 (1).jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    align-items: center;
+    padding: 135px 0 90px;
+    margin: 0;
+}
+
+#title {
+    color: #a2caff;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    display: flex;
+    align-self: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    margin-left: 15%;
+}
+#greeting {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+#intro {
+    color: #ffffff;
+    font-size: 25px;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    gap: 5px;
+    display: flex;
+    align-self: last baseline;
+}
+#name {
+    color: #f9f0ab;
+    font-size: 50px;
+    font-family: 'Inter', sans-serif;
+    margin: 5px;
+    gap: 50px;
+    display: flex;
+    align-self: last baseline;
+}
+#campus {
+    color: #edecec;
+    font-size: 20px;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    text-align: center;
+}
+#campus a {
+
+    text-decoration: none;
+    color: white;
+}
+
+#profile-photo {
+    display: flex;
+    margin-left: auto; /* Replaces justify-self: end */
+    align-items: center;
+    margin-right: 100px;
+}
+#profilepng {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ffffff;
+}
+
+#title-buttons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#myportfolio {
+    margin: 20px;
+    width: 150px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    padding: 10px 20px;
+    backdrop-filter: blur(10px);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background-color: rgba(255, 252, 252, 0.337);
+    border-radius: 20px;    
+}
+
+
+#contact-info {
+    color: rgb(7, 7, 7);
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    background-color: rgba(255, 255, 255, 0.2);
+
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#container2 {
+    background: url("../img/background/vecteezy_abstract-gradient-blue-light-background_10082270.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    min-height: 100vh;
+    width: 100%;
+    margin: 0;
+    padding: 40px 0;
+    display: flex;
+    flex-direction: column;
+}
+
+
+#services {
+    background: url("../img/background/vecteezy_abstract-gradient-blue-light-background_10082270.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    min-height: 100vh;
+    width: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0;
+}
+
+#container2 {
+
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+#services-boxes {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+    gap: 20px;
+    width: 90%;
+    align-self: center;
+    justify-self: center;
+}
+
+#container2 h1 {
+    color: rgb(0, 0, 0);
+    font-family: 'Inter', sans-serif;
+    font-size: 30px;
+    margin-left: 70px;
+    margin-top: 0;
+}
+
+.sbox {
+    height: 300px;
+    min-width: 3vh;
+    background: rgb(221, 221, 221);
+    padding: 20px 50px;
+    border-radius: 30px;
+}
+
+#box-1 {
+    background: #ffdf6d;
+}
+
+
+#container3 {
+    position: relative;
+    overflow: hidden;
+    /* Layer 1 (top): white fade at bottom | Layer 2 (bottom): existing gradient */
+    background-image: 
+        linear-gradient(to bottom, rgba(255, 255, 255, 0) 60%, rgba(255, 255, 255, 1) 100%),
+        url("../img/background/vecteezy_abstract-gradient-blue-light-background_10082270.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    min-height: 100vh;
+    width: 100%;
+    margin: 0;
+    padding: 40px 0;
+    display: flex;
+    flex-direction: column;
+}
+
+#container3::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../img/background/cvsu-naic.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    opacity: 0.15; /* Adjust between 0.1 and 0.25 for subtlety */
+    /* Fades the CvSU photo smoothly into white at the bottom */
+    -webkit-mask-image: linear-gradient(to bottom, black 55%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 55%, transparent 100%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+#container3 > * {
+    position: relative;
+    z-index: 1;
+}
+
+#aboutme-paragraph {
+    color: #0f172a;
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    margin-left: 70px;
+    margin-top: 20px;
+}
+#cvsu-logo {
+    width: 300px;
+    align-self: center;
+}
+#aboutme-text {
+    display: flex;
+    height: 100%;
+    flex-direction: row;
+    margin-left: 70px;
+    margin-top: 20px;
+    gap: 20px;
+    align-items: center;
+}
+#profilepngaboutme {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ffffff;
+    display: flex;
+    margin: 0;
+}
+
+#portfolio {
+    width: 100%;
+}
+
+#container4 {
+    background: linear-gradient(180deg, #ffffff 0%, #e0f2fe 35%, #bae6fd 100%);
+    min-height: 100vh;
+    width: 100%;
+    padding: 80px 70px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#portfolio-text {
+    max-width: 700px;
+    margin-bottom: 40px;
+}
+
+#portfolio-text h1 {
+    font-size: 32px;
+    color: #0f172a;
+    margin: 0 0 12px 0;
+}
+
+#portfolio-text p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #334155;
+    margin: 0;
+}
+
+#portfolio-boxes {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 28px;
+    width: 100%;
+}
+
+.portfolio-box {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 20px;
+    overflow: hidden; /* Clips the top corners of the image to match the card */
+    box-shadow: 0 10px 25px rgba(14, 116, 144, 0.1);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.portfolio-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 32px rgba(14, 116, 144, 0.18);
+}
+
+.portfolio-box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.portfolio-box h2 {
+    font-size: 20px;
+    color: #0369a1;
+    margin: 20px 24px 8px;
+}
+
+.portfolio-box p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #475569;
+    margin: 0 24px 24px;
+}
+
+#telephone, #email {
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+    margin-left: 20px;
+}
